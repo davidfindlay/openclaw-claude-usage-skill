@@ -1,0 +1,16 @@
+# claude-usage (OpenClaw skill)
+
+OpenClaw skill wrapper for the local `claude-usage` CLI.
+
+## Purpose
+Returns concise Claude usage information by running:
+
+```bash
+claude-usage --plain
+```
+
+## Prerequisites
+- `claude-usage` installed on PATH on the OpenClaw host.
+
+## License
+GPL-3.0
